@@ -28,11 +28,8 @@
     "source-map-support": "^0.5.19"
   },
   "overrides": {
-    "@babel/traverse": "7.23.2",
-    "cross-spawn@>=6.0.0 <7.0.0": "6.0.10",
-    "cross-spawn@>=7.0.0 <8.0.0": "7.1.2",
-    "form-data": "2.5.5",
-    "json-schema": "0.4.0",
-    "minimist": "1.2.6"
+    "request": {
+      "form-data": "2.5.5"
+    }
   }
 }
